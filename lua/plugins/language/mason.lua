@@ -26,7 +26,6 @@ return {
         "gopls",
         "rust-analyzer",
         "golangci-lint",
-        "rustfmt",
 
         -- format and lint python files
         -- "biome",
